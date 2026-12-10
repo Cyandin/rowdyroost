@@ -1,6 +1,6 @@
 services:
   retro-games:
-    image: nginx:alpine@sha256:df221db836e1754089190208cee7eeda94f233197056426eda74a43ab1abeac2
+    image: nginx:alpine@sha256:15306c4d74667b1bc983f3683fd35331b2eceb1325c860df6905b568b3a0ebbb
     container_name: retro-games
     restart: unless-stopped
     ports:
