@@ -39,7 +39,7 @@ services:
       - gluetun
 
   plex:
-    image: lscr.io/linuxserver/plex:latest@sha256:01a53d9c7adcbb3701fbb0a4230c0a37c85453759b6b05a67356c3c7a09de08d
+    image: lscr.io/linuxserver/plex:latest@sha256:61b02a5581f539c418fd3aea890852ca35609ca8f47dba84283586cc168a1292
     container_name: plex
     ports:
       - "32400:32400"
